@@ -11,13 +11,20 @@ namespace Player
 
         private InputAction m_inspectButton;
         private PickupController m_pickupController;
+        private Camera m_mainCamera;
 
-        private float m_mouseSensitivity = 2f;
+        [Header("Inspection Look Settings")]
+        [SerializeField] private float m_mouseSensitivity = 2f;
+        [SerializeField] private float m_zoomSpeed = 10f;
+        [SerializeField] private float m_zoomAmount = 30f;
+
+        private float m_targetFOV = 60f;
 
         private void Start()
         {
             m_inspectButton = InputSystem.actions.FindAction("Inspect");
             m_pickupController = GetComponent<PickupController>();
+            m_mainCamera = GetComponent<Camera>();
         }
 
         private void Update()
@@ -27,11 +34,15 @@ namespace Player
                 Debug.Log("Inspecting item");
                 inspectingItem = true;
                 HandleItemInspection();
+                m_targetFOV = m_zoomAmount;
             }
             else
             {
                 inspectingItem = false;
+                m_targetFOV = 60f;
             }
+
+            m_mainCamera.fieldOfView = Mathf.Lerp(m_mainCamera.fieldOfView, m_targetFOV, m_zoomSpeed * Time.deltaTime);
         }
 
         void HandleItemInspection()
