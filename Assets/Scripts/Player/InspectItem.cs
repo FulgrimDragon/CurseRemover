@@ -12,6 +12,10 @@ namespace Player
         private InputAction m_inspectButton;
         private PickupController m_pickupController;
 
+        private float m_mouseSensitivity = 2f;
+        private float m_rotationAngleY = 0f;
+        private float m_rotationAngleX = 0f;
+
         private void Start()
         {
             m_inspectButton = InputSystem.actions.FindAction("Inspect");
@@ -34,7 +38,13 @@ namespace Player
 
         void HandleItemInspection()
         {
-            //handle item rotation
+            Vector2 mouseDelta = new Vector2(Mouse.current.delta.x.ReadValue(), Mouse.current.delta.y.ReadValue());
+
+            float frameRotationY = -mouseDelta.y * m_mouseSensitivity;
+            float frameRotationX = mouseDelta.x * m_mouseSensitivity;
+            Quaternion frameRotation = Quaternion.Euler(frameRotationY, frameRotationX, 0f);
+
+            m_pickupController.m_heldObject.transform.localRotation *= frameRotation;
         }
     }
 }

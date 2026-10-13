@@ -10,7 +10,7 @@ namespace Player
 
         [Header("Pickup Settings")]
         [SerializeField] Transform m_holdPoint;
-        private GameObject m_heldObject;
+        public GameObject m_heldObject;
         private Rigidbody m_heldObjectRB;
 
         [Header("Physics Parameters")]
