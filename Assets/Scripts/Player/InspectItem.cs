@@ -34,7 +34,7 @@ namespace Player
 
         void HandleItemInspection()
         {
-            //do inspection logic here
+            //handle item rotation
         }
     }
 }

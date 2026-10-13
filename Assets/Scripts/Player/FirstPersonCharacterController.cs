@@ -16,6 +16,7 @@ namespace Player
 
         private Camera m_mainCamera;
         private CharacterController m_characterController;
+        private InspectItem m_inspectItem;
 
         private InputAction m_moveInput;
 
@@ -24,6 +25,7 @@ namespace Player
 
         private void Start()
         {
+            m_inspectItem = GetComponentInChildren<InspectItem>();
             m_mainCamera = GetComponentInChildren<Camera>();
             m_characterController = GetComponent<CharacterController>();
 
@@ -39,7 +41,10 @@ namespace Player
             Vector2 mouseDelta = new Vector2(Mouse.current.delta.x.ReadValue(), Mouse.current.delta.y.ReadValue());
 
             HandleMovement(moveInput);
-            HandleMouseLook(mouseDelta);
+            if (!m_inspectItem.inspectingItem)
+            {
+                HandleMouseLook(mouseDelta);
+            }
         }
 
         void HandleMovement(Vector2 moveInput)
