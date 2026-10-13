@@ -958,6 +958,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PickupController
   isItemHeld: 0
   m_holdPoint: {fileID: 1312537894}
+  m_heldObject: {fileID: 0}
   m_pickupRange: 5
   m_pickupForce: 150
   m_snappiness: 10
@@ -977,7 +978,7 @@ MonoBehaviour:
   m_holdPoint: {fileID: 1312537894}
   m_defaultDistance: 1.5
   m_maxDistance: 1.5
-  m_minDistance: 0.5
+  m_minDistance: 1.1
   m_scrollIncriment: 0.05
 --- !u!114 &789854930
 MonoBehaviour:
@@ -993,6 +994,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   inspectingItem: 0
   m_holdPoint: {fileID: 1312537894}
+  m_mouseSensitivity: 0.3
+  m_zoomSpeed: 10
+  m_zoomAmount: 30
 --- !u!1 &880029346
 GameObject:
   m_ObjectHideFlags: 0
