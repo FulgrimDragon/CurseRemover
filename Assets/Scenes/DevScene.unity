@@ -816,6 +816,7 @@ GameObject:
   - component: {fileID: 789854924}
   - component: {fileID: 789854927}
   - component: {fileID: 789854928}
+  - component: {fileID: 789854929}
   m_Layer: 0
   m_Name: CharcterCamera
   m_TagString: MainCamera
@@ -959,6 +960,22 @@ MonoBehaviour:
   m_pickupForce: 150
   m_snappiness: 10
   m_rotationSpeed: 10
+--- !u!114 &789854929
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 789854923}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 059b7445e5d6be046bd16731568d92f2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  m_holdPoint: {fileID: 1312537894}
+  m_maxDistance: 1.5
+  m_minDistance: 0.5
+  m_scrollIncriment: 0.05
 --- !u!1 &880029346
 GameObject:
   m_ObjectHideFlags: 0

@@ -5,6 +5,9 @@ namespace Player
 {
     public class PickupController : MonoBehaviour
     {
+        [Header("Flags")]
+        public bool isItemHeld = false;
+
         [Header("Pickup Settings")]
         [SerializeField] Transform m_holdPoint;
         private GameObject m_heldObject;
@@ -28,7 +31,6 @@ namespace Player
         {
             if(m_pickupInput.triggered)
             {
-                Debug.Log("Pickup Input Triggered");
                 if(m_heldObject == null)
                 {
                     RaycastHit hit;
@@ -53,6 +55,11 @@ namespace Player
             {
                 MoveHeldObject();
                 RotateTowardsPlayer();
+                isItemHeld = true;
+            }
+            else
+            {
+                isItemHeld= false;
             }
 
         }
