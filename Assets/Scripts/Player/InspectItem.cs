@@ -13,8 +13,6 @@ namespace Player
         private PickupController m_pickupController;
 
         private float m_mouseSensitivity = 2f;
-        private float m_rotationAngleY = 0f;
-        private float m_rotationAngleX = 0f;
 
         private void Start()
         {
