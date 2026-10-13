@@ -19,12 +19,13 @@ namespace Player
         [SerializeField] private float m_snappiness = 10f;
         [SerializeField] private float m_rotationSpeed = 10f;
 
-
         private InputAction m_pickupInput;
+        private InspectItem m_inspectItem;
 
         private void Start()
         {
             m_pickupInput = InputSystem.actions.FindAction("Interact");
+            m_inspectItem = GetComponent<InspectItem>();
         }
 
         private void Update()
@@ -54,7 +55,10 @@ namespace Player
             if(m_heldObject != null)
             {
                 MoveHeldObject();
-                RotateTowardsPlayer();
+                if (!m_inspectItem.inspectingItem)
+                {
+                    RotateTowardsPlayer();
+                }
                 isItemHeld = true;
             }
             else
