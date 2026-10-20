@@ -826,6 +826,35 @@
                     "isPartOfComposite": false
                 }
             ]
+        },
+        {
+            "name": "Developer",
+            "id": "a61bbb8d-5876-4891-a156-d3bb20b9968e",
+            "actions": [
+                {
+                    "name": "SpawnMaterial",
+                    "type": "Button",
+                    "id": "2e3b6d9d-f9be-4f9b-aad7-fd590d76aebb",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "ca041726-32d5-4865-b4ef-b017bfd8fcfc",
+                    "path": "<Keyboard>/m",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "SpawnMaterial",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
         }
     ],
     "controlSchemes": [
