@@ -8,7 +8,7 @@ namespace Object
         [Header("Flags")]
         public bool isHeld = false;
 
-        [SerializeField]private PickupController m_pickupController;
+        private PickupController m_pickupController;
 
         private void Start()
         {
@@ -17,12 +17,16 @@ namespace Object
 
         private void Update()
         {
-            IsObjectBeingHeld();
+            isHeld = IsObjectBeingHeld();
+            
         }
 
-        void IsObjectBeingHeld()
+        bool IsObjectBeingHeld()
         {
-
+            if (m_pickupController.m_heldObject != null)
+            {
+                return m_pickupController.m_heldObject == gameObject;
+            }else return false;
         }
     }
 }
