@@ -246,6 +246,28 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!114 &237476897 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2453405439497424528, guid: 74039381b927b55439b846c7caf77b87, type: 3}
+  m_PrefabInstance: {fileID: 658098751982726897}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bcab9066a455b4e4e9fdbde69cc1a4dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CurseRemoveTable.CandlePoint
+--- !u!114 &320104613 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7329846820309672099, guid: 74039381b927b55439b846c7caf77b87, type: 3}
+  m_PrefabInstance: {fileID: 658098751982726897}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bcab9066a455b4e4e9fdbde69cc1a4dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &365577331
 GameObject:
   m_ObjectHideFlags: 0
@@ -582,6 +604,28 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1150065390}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+--- !u!114 &469740225 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7407469323072482588, guid: 74039381b927b55439b846c7caf77b87, type: 3}
+  m_PrefabInstance: {fileID: 658098751982726897}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bcab9066a455b4e4e9fdbde69cc1a4dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CurseRemoveTable.CandlePoint
+--- !u!114 &526830115 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8041560219886136004, guid: 74039381b927b55439b846c7caf77b87, type: 3}
+  m_PrefabInstance: {fileID: 658098751982726897}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bcab9066a455b4e4e9fdbde69cc1a4dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CurseRemoveTable.CandlePoint
 --- !u!1 &627910928
 GameObject:
   m_ObjectHideFlags: 0
@@ -629,6 +673,15 @@ MonoBehaviour:
   m_materialSpawnPoint: {fileID: 732374755}
   m_materials:
   - {fileID: 9003682920536865883, guid: 03a32e6892fdeee4fa3bdf1ee6b23757, type: 3}
+  m_candlePoint:
+  - {fileID: 320104613}
+  - {fileID: 982155803}
+  - {fileID: 237476897}
+  - {fileID: 2032806187}
+  - {fileID: 526830115}
+  - {fileID: 1831548503}
+  - {fileID: 825808982}
+  - {fileID: 469740225}
 --- !u!1 &732374755
 GameObject:
   m_ObjectHideFlags: 0
@@ -692,6 +745,17 @@ Transform:
   - {fileID: 1390274426}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: -90}
+--- !u!114 &825808982 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3700737847448521298, guid: 74039381b927b55439b846c7caf77b87, type: 3}
+  m_PrefabInstance: {fileID: 658098751982726897}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bcab9066a455b4e4e9fdbde69cc1a4dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CurseRemoveTable.CandlePoint
 --- !u!1 &895876261
 GameObject:
   m_ObjectHideFlags: 0
@@ -804,6 +868,17 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1150065390}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &982155803 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4754752021628815811, guid: 74039381b927b55439b846c7caf77b87, type: 3}
+  m_PrefabInstance: {fileID: 658098751982726897}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bcab9066a455b4e4e9fdbde69cc1a4dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CurseRemoveTable.CandlePoint
 --- !u!1 &1150065389
 GameObject:
   m_ObjectHideFlags: 0
@@ -1883,6 +1958,17 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1150065390}
   m_LocalEulerAnglesHint: {x: 0, y: -180, z: 0}
+--- !u!114 &1831548503 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4730029966438487514, guid: 74039381b927b55439b846c7caf77b87, type: 3}
+  m_PrefabInstance: {fileID: 658098751982726897}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bcab9066a455b4e4e9fdbde69cc1a4dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CurseRemoveTable.CandlePoint
 --- !u!1 &1917572931
 GameObject:
   m_ObjectHideFlags: 0
@@ -1995,6 +2081,17 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1150065390}
   m_LocalEulerAnglesHint: {x: 0, y: -90, z: 0}
+--- !u!114 &2032806187 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4373244621899131668, guid: 74039381b927b55439b846c7caf77b87, type: 3}
+  m_PrefabInstance: {fileID: 658098751982726897}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bcab9066a455b4e4e9fdbde69cc1a4dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CurseRemoveTable.CandlePoint
 --- !u!1 &2097502597
 GameObject:
   m_ObjectHideFlags: 0
@@ -2117,7 +2214,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 6417856660644944404, guid: 74039381b927b55439b846c7caf77b87, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -5.063001
+      value: -5.375
       objectReference: {fileID: 0}
     - target: {fileID: 6417856660644944404, guid: 74039381b927b55439b846c7caf77b87, type: 3}
       propertyPath: m_LocalPosition.y
@@ -2212,9 +2309,9 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 3646345641032635832, guid: 1cc702cebec5e794ba410ea81ccb0b18, type: 3}
-      propertyPath: m_SlopeLimit
-      value: 90
+    - target: {fileID: 6629761275816113038, guid: 1cc702cebec5e794ba410ea81ccb0b18, type: 3}
+      propertyPath: m_maxDistance
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7366092397468407248, guid: 1cc702cebec5e794ba410ea81ccb0b18, type: 3}
       propertyPath: m_Name
