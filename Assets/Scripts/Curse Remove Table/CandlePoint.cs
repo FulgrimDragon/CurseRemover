@@ -1,3 +1,4 @@
+using Object.Material;
 using UnityEngine;
 
 namespace CurseRemoveTable
@@ -11,7 +12,11 @@ namespace CurseRemoveTable
         {
             if (other.CompareTag("Candle"))
             {
-
+                ObjectCandle candle = other.GetComponent<ObjectCandle>();
+                if (candle != null)
+                {
+                    // DO THING
+                }
             }
         }
     }
