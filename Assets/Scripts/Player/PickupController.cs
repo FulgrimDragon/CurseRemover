@@ -7,10 +7,10 @@ namespace Player
     {
         [Header("Flags")]
         public bool isItemHeld = false;
+        public GameObject m_heldObject;
 
         [Header("Pickup Settings")]
         [SerializeField] Transform m_holdPoint;
-        public GameObject m_heldObject;
         private Rigidbody m_heldObjectRB;
 
         [Header("Physics Parameters")]
