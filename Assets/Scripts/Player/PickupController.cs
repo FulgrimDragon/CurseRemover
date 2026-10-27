@@ -86,7 +86,6 @@ namespace Player
             m_heldObjectRB.linearDamping = 0;
             m_heldObjectRB.angularDamping = 0.05f;
 
-            m_heldObjectRB.transform.parent = null;
             m_heldObject = null;
         }
 
