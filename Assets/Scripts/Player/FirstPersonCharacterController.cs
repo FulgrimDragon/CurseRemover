@@ -22,6 +22,7 @@ namespace Player
 
         private Vector3 m_moveDirection = Vector3.zero;
         private float m_lookAngle = 0f;
+        private float m_LockedYPosition;
 
         private void Start()
         {
@@ -33,6 +34,8 @@ namespace Player
 
             Cursor.lockState = CursorLockMode.Locked;
             Cursor.visible = false;
+
+            m_LockedYPosition = transform.position.y;
         }
 
         private void Update()
@@ -52,14 +55,18 @@ namespace Player
             Vector3 forward = transform.TransformDirection(Vector3.forward);
             Vector3 right = transform.TransformDirection(Vector3.right);
 
-            float oldY = m_moveDirection.y;
-
             Vector2 speed = new Vector2(moveInput.x * m_moveSpeed, moveInput.y * m_moveSpeed);
 
             m_moveDirection = (forward * speed.y) + (right * speed.x);
-            m_moveDirection.y = oldY;
+
+            m_moveDirection.y = 0f;
 
             m_characterController.Move(m_moveDirection * Time.deltaTime);
+
+            //Lock Y
+            Vector3 currentPosition = transform.position;
+            currentPosition.y = m_LockedYPosition;
+            transform.position = currentPosition;
         }
 
         void HandleMouseLook(Vector2 mouseDelta)
