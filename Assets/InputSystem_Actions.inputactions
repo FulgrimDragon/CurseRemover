@@ -840,6 +840,16 @@
                     "interactions": "",
                     "initialStateCheck": false,
                     "priority": 0
+                },
+                {
+                    "name": "ResetTable",
+                    "type": "Button",
+                    "id": "d97ad587-a7cf-4158-b08f-b800dd1c6c2a",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
                 }
             ],
             "bindings": [
@@ -851,6 +861,17 @@
                     "processors": "",
                     "groups": "",
                     "action": "SpawnMaterial",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "642d89b1-b63c-441a-af7b-9353e8e6f439",
+                    "path": "<Keyboard>/r",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "ResetTable",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
