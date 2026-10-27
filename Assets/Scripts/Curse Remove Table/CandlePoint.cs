@@ -1,16 +1,18 @@
 using UnityEngine;
 
-public class CandlePoint : MonoBehaviour
+namespace CurseRemoveTable
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public class CandlePoint : MonoBehaviour
     {
-        
-    }
+        [Header("Flags")]
+        public bool isCandleInPlace = false;
 
-    // Update is called once per frame
-    void Update()
-    {
-        
+        private void OnTriggerEnter(Collider other)
+        {
+            if (other.CompareTag("Candle"))
+            {
+
+            }
+        }
     }
 }

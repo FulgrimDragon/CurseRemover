@@ -149,6 +149,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 113409584461615484}
+  - component: {fileID: 8712159895611517470}
   m_Layer: 0
   m_Name: Candle
   m_TagString: Candle
@@ -172,3 +173,17 @@ Transform:
   - {fileID: 1618700898977958439}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8712159895611517470
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9003682920536865883}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5d7fd9cc9053844d95ab6d4356549d4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Object.ObjectBase
+  isHeld: 0
+  m_pickupController: {fileID: 0}
