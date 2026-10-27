@@ -27,5 +27,6 @@ public class DevTools : MonoBehaviour
     {
         Transform objTrans = m_materialSpawnPoint.transform;
         GameObject instance = Instantiate(m_materials[0], objTrans); 
+        instance.transform.SetParent(null, true);
     }
 }
