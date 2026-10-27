@@ -185,8 +185,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PickupController
   isItemHeld: 0
-  m_holdPoint: {fileID: 4425575962214999206}
   m_heldObject: {fileID: 0}
+  m_holdPoint: {fileID: 4425575962214999206}
   m_pickupRange: 5
   m_pickupForce: 150
   m_snappiness: 10
@@ -394,7 +394,7 @@ CharacterController:
   serializedVersion: 3
   m_Height: 2
   m_Radius: 0.5
-  m_SlopeLimit: 45
+  m_SlopeLimit: 90
   m_StepOffset: 0.3
   m_SkinWidth: 0.08
   m_MinMoveDistance: 0.001

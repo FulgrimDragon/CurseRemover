@@ -119,6 +119,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bcab9066a455b4e4e9fdbde69cc1a4dd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isCandleInPlace: 0
 --- !u!1 &940989092994402065
 GameObject:
   m_ObjectHideFlags: 0
@@ -540,7 +541,7 @@ GameObject:
   - component: {fileID: 8023981475315629721}
   - component: {fileID: 4940909594019972288}
   - component: {fileID: 4235261408073723512}
-  - component: {fileID: 7414994194221549238}
+  - component: {fileID: 7303068781721946127}
   m_Layer: 0
   m_Name: TableCentreObj
   m_TagString: Untagged
@@ -620,8 +621,8 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!136 &7414994194221549238
-CapsuleCollider:
+--- !u!64 &7303068781721946127
+MeshCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -638,11 +639,10 @@ CapsuleCollider:
   m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 2
-  m_Radius: 0.5000001
-  m_Height: 2
-  m_Direction: 1
-  m_Center: {x: 0.000000059604645, y: 0, z: -0.00000008940697}
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &7961945496035674959
 GameObject:
   m_ObjectHideFlags: 0
@@ -708,8 +708,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 0.7, y: 0.7, z: 0.7}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 2434500338007035703}
   - {fileID: 2688017992697772140}
