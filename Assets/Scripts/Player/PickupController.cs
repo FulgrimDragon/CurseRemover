@@ -80,7 +80,7 @@ namespace Player
             }
         }
 
-        void Drop()
+        public void Drop()
         {
             m_heldObjectRB.useGravity = true;
             m_heldObjectRB.linearDamping = 0;
