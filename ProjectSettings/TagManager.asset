@@ -4,8 +4,8 @@
 TagManager:
   serializedVersion: 3
   tags:
-  - Materials
   - CursedObject
+  - Material
   layers:
   - Default
   - TransparentFX
