@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 8857940174216903200}
   - component: {fileID: 7748223392144032464}
   - component: {fileID: 444107737286110845}
-  - component: {fileID: 2079997213918318822}
+  - component: {fileID: 2449217054420874093}
   m_Layer: 0
   m_Name: CandleObject
   m_TagString: Candle
@@ -141,7 +141,7 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!114 &2079997213918318822
+--- !u!114 &2449217054420874093
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -150,9 +150,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 7775945389277554464}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a5d7fd9cc9053844d95ab6d4356549d4, type: 3}
+  m_Script: {fileID: 11500000, guid: 96383e7661504094a98ee57f991c527e, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Object.ObjectBase
+  m_EditorClassIdentifier: Assembly-CSharp::Object.Material.ObjectCandle
   isHeld: 0
 --- !u!1 &9003682920536865883
 GameObject:
