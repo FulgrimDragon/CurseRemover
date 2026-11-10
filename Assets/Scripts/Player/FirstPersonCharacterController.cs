@@ -1,3 +1,4 @@
+using UI;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -17,18 +18,21 @@ namespace Player
         private Camera m_mainCamera;
         private CharacterController m_characterController;
         private InspectItem m_inspectItem;
+        private UIController m_UIController;
 
         private InputAction m_moveInput;
 
         private Vector3 m_moveDirection = Vector3.zero;
         private float m_lookAngle = 0f;
         private float m_LockedYPosition;
+        [SerializeField] private bool m_lookingEnabled;
 
         private void Start()
         {
             m_inspectItem = GetComponentInChildren<InspectItem>();
             m_mainCamera = GetComponentInChildren<Camera>();
             m_characterController = GetComponent<CharacterController>();
+            m_UIController = FindAnyObjectByType<UIController>();
 
             m_moveInput = InputSystem.actions.FindAction("Move");
 
@@ -44,10 +48,11 @@ namespace Player
             Vector2 mouseDelta = new Vector2(Mouse.current.delta.x.ReadValue(), Mouse.current.delta.y.ReadValue());
 
             HandleMovement(moveInput);
-            if (!m_inspectItem.inspectingItem)
-            {
-                HandleMouseLook(mouseDelta);
-            }
+
+            if (!m_inspectItem.inspectingItem && !m_UIController.CompendiumActive) m_lookingEnabled = true; else m_lookingEnabled = false;
+
+            HandleMouseLook(mouseDelta, m_lookingEnabled);
+
         }
 
         void HandleMovement(Vector2 moveInput)
@@ -69,13 +74,16 @@ namespace Player
             transform.position = currentPosition;
         }
 
-        void HandleMouseLook(Vector2 mouseDelta)
+        void HandleMouseLook(Vector2 mouseDelta, bool mouseLookEnabled)
         {
-            m_lookAngle += -mouseDelta.y * m_mouseSensitivity;
-            m_lookAngle = Mathf.Clamp(m_lookAngle, -m_maxLookAngle, m_maxLookAngle);
+            if (mouseLookEnabled)
+            {
+                m_lookAngle += -mouseDelta.y * m_mouseSensitivity;
+                m_lookAngle = Mathf.Clamp(m_lookAngle, -m_maxLookAngle, m_maxLookAngle);
 
-            m_mainCamera.transform.localRotation = Quaternion.Euler(m_lookAngle, 0f, 0f);
-            transform.rotation *= Quaternion.Euler(0f, mouseDelta.x * m_mouseSensitivity, 0f);
+                m_mainCamera.transform.localRotation = Quaternion.Euler(m_lookAngle, 0f, 0f);
+                transform.rotation *= Quaternion.Euler(0f, mouseDelta.x * m_mouseSensitivity, 0f);
+            }
         }
-}
+    }
 }
