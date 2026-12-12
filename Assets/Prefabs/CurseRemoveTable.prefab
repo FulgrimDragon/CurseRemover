@@ -703,7 +703,7 @@ Transform:
   m_GameObject: {fileID: 3953055832069870759}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0.00000016391276}
-  m_LocalPosition: {x: -0.00000017881393, y: 0.571, z: -0.7499993}
+  m_LocalPosition: {x: -0, y: 0.571, z: -0.7499993}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -804,7 +804,7 @@ Transform:
   m_GameObject: {fileID: 4305360294313793296}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0.00000016391276}
-  m_LocalPosition: {x: 0.7500006, y: 0.571, z: -0.00000029802322}
+  m_LocalPosition: {x: 0.7500006, y: 0.571, z: -0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1547,14 +1547,14 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 9035216523843931351}
-  - {fileID: 7404065546532549905}
-  - {fileID: 3242142056372393143}
-  - {fileID: 4700470420616507821}
-  - {fileID: 5767025792298529610}
-  - {fileID: 6700821539357398441}
-  - {fileID: 2694091400634199999}
   - {fileID: 4876884333963337483}
+  - {fileID: 2694091400634199999}
+  - {fileID: 6700821539357398441}
+  - {fileID: 5767025792298529610}
+  - {fileID: 4700470420616507821}
+  - {fileID: 3242142056372393143}
+  - {fileID: 7404065546532549905}
+  - {fileID: 9035216523843931351}
   m_Father: {fileID: 6417856660644944404}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &8002283241218316096
@@ -1566,6 +1566,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6417856660644944404}
+  - component: {fileID: 7935365919937300844}
   m_Layer: 0
   m_Name: CurseRemoveTable
   m_TagString: Untagged
@@ -1590,6 +1591,19 @@ Transform:
   - {fileID: 2434500338007035703}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7935365919937300844
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8002283241218316096}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cc5ead3da684204d833be0b43472f7f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  m_candlePoints: []
 --- !u!1 &8312832358207958244
 GameObject:
   m_ObjectHideFlags: 0
