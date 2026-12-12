@@ -3649,7 +3649,8 @@ PrefabInstance:
       propertyPath: m_TagString
       value: CandlePoint
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 6175494871332311804, guid: 74039381b927b55439b846c7caf77b87, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
