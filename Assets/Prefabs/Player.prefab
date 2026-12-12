@@ -46,6 +46,7 @@ GameObject:
   - component: {fileID: 703891370226770455}
   - component: {fileID: 6629761275816113038}
   - component: {fileID: 3606123651430518486}
+  - component: {fileID: 3371475966841847081}
   m_Layer: 0
   m_Name: CharcterCamera
   m_TagString: MainCamera
@@ -205,7 +206,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   m_holdPoint: {fileID: 4425575962214999206}
   m_defaultDistance: 1.5
-  m_maxDistance: 1.5
+  m_maxDistance: 2
   m_minDistance: 1.1
   m_scrollIncriment: 0.05
 --- !u!114 &3606123651430518486
@@ -225,6 +226,18 @@ MonoBehaviour:
   m_mouseSensitivity: 0.3
   m_zoomSpeed: 10
   m_zoomAmount: 30
+--- !u!114 &3371475966841847081
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2727149877903683531}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5df7dd18684e264ab0f49fbf25cd116, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &6375265586200339626
 GameObject:
   m_ObjectHideFlags: 0
@@ -414,3 +427,4 @@ MonoBehaviour:
   m_moveSpeed: 2
   m_mouseSensitivity: 0.2
   m_maxLookAngle: 90
+  m_lookingEnabled: 0
