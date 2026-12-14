@@ -21,6 +21,7 @@ namespace CurseRemoveTable
         {
             if(CheckForCursedObject())
                 CheckForBlueCurse();
+           else m_curseCanBeRemoved = false;
         }
 
         bool CheckForCursedObject()
