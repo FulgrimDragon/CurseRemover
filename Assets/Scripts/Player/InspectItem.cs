@@ -29,7 +29,7 @@ namespace Player
 
         private void Update()
         {
-            if (m_pickupController.isItemHeld && m_inspectButton.IsPressed())
+            if(m_pickupController.isItemHeld && m_inspectButton.IsPressed())
             {
                 Debug.Log("Inspecting item");
                 inspectingItem = true;
@@ -53,7 +53,8 @@ namespace Player
             float frameRotationX = mouseDelta.x * m_mouseSensitivity;
             Quaternion frameRotation = Quaternion.Euler(frameRotationY, frameRotationX, 0f);
 
-            m_pickupController.m_heldObject.transform.localRotation *= frameRotation;
+            if(m_pickupController.m_heldObject != null)
+                m_pickupController.m_heldObject.transform.localRotation *= frameRotation;
         }
     }
 }
