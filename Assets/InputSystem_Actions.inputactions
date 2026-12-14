@@ -871,6 +871,16 @@
                     "interactions": "",
                     "initialStateCheck": false,
                     "priority": 0
+                },
+                {
+                    "name": "RemoveCursesAll",
+                    "type": "Button",
+                    "id": "0c225d94-9d93-402f-b936-9527981b691f",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
                 }
             ],
             "bindings": [
@@ -893,6 +903,17 @@
                     "processors": "",
                     "groups": "",
                     "action": "ResetTable",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "cf5fec9f-f812-45e2-aa42-603224c13938",
+                    "path": "<Keyboard>/u",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "RemoveCursesAll",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
