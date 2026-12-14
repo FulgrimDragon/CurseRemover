@@ -5,28 +5,35 @@ namespace CurseRemoveTable
 {
     public class CurseRemoveTableController : MonoBehaviour
     {
-        [SerializeField] private GameObject[] m_candlePoints;
-        [SerializeField] private CandlePoint[] m_candlePointScripts;
+        [SerializeField] private CandlePoint[] m_candlePoints;
+        private DetectCursedObj m_detectCursedObj;
 
-        void Start()
+        private void Start()
         {
-            m_candlePointScripts = new CandlePoint[m_candlePoints.Length];
-            for(int i = 0;i < m_candlePoints.Length;i++)
-            {
-                m_candlePointScripts[i] = m_candlePoints[i].GetComponent<CandlePoint>();
-            }
+            m_detectCursedObj = FindAnyObjectByType<DetectCursedObj>();
         }
 
         void Update()
         {
-            CheckForBlueCurse();
+            if(CheckForCursedObject())
+                CheckForBlueCurse();
+        }
+
+        bool CheckForCursedObject()
+        {
+            if(m_detectCursedObj.isCursedObjInTriggerZone)
+            {
+                Debug.Log("Cursed Object On Table");
+                return true;
+            }
+            return false;
         }
 
         void CheckForBlueCurse()
         {
-            if(m_candlePointScripts[1].isCandleInPlace && m_candlePointScripts[4].isCandleInPlace && m_candlePointScripts[7].isCandleInPlace)
+            if(m_candlePoints[1].isCandleInPlace && m_candlePoints[4].isCandleInPlace && m_candlePoints[7].isCandleInPlace)
             {
-                Debug.Log("Blue Curse Can be Removed");
+                Debug.Log("Blue curse can be removed");
             }
         }
     }

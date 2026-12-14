@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 4754752021628815811}
   m_Layer: 0
   m_Name: CandlePoint_2
-  m_TagString: Untagged
+  m_TagString: CandlePoint
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -81,7 +81,7 @@ GameObject:
   - component: {fileID: 7329846820309672099}
   m_Layer: 0
   m_Name: CandlePoint_1
-  m_TagString: Untagged
+  m_TagString: CandlePoint
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -149,7 +149,7 @@ GameObject:
   - component: {fileID: 4730029966438487514}
   m_Layer: 0
   m_Name: CandlePoint_6
-  m_TagString: Untagged
+  m_TagString: CandlePoint
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -329,7 +329,7 @@ GameObject:
   - component: {fileID: 4373244621899131668}
   m_Layer: 0
   m_Name: CandlePoint_4
-  m_TagString: Untagged
+  m_TagString: CandlePoint
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -397,7 +397,7 @@ GameObject:
   - component: {fileID: 7407469323072482588}
   m_Layer: 0
   m_Name: CandlePoint_8
-  m_TagString: Untagged
+  m_TagString: CandlePoint
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -689,7 +689,7 @@ GameObject:
   - component: {fileID: 3700737847448521298}
   m_Layer: 0
   m_Name: CandlePoint_7
-  m_TagString: Untagged
+  m_TagString: CandlePoint
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -790,7 +790,7 @@ GameObject:
   - component: {fileID: 8041560219886136004}
   m_Layer: 0
   m_Name: CandlePoint_5
-  m_TagString: Untagged
+  m_TagString: CandlePoint
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1531,6 +1531,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7373d5fe06f843340a40171541a1699a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Button.ResetButton
+  m_candlePoint: []
 --- !u!1 &7555244012944825712
 GameObject:
   m_ObjectHideFlags: 0
@@ -1715,6 +1716,7 @@ Transform:
   - {fileID: 2688017992697772140}
   - {fileID: 2434500338007035703}
   - {fileID: 931986508070669302}
+  - {fileID: 9163888744532119461}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &7935365919937300844
@@ -1729,8 +1731,81 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2cc5ead3da684204d833be0b43472f7f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  m_candlePoints: []
-  m_candlePointScripts: []
+  m_candlePoints:
+  - {fileID: 7329846820309672099}
+  - {fileID: 4754752021628815811}
+  - {fileID: 2453405439497424528}
+  - {fileID: 4373244621899131668}
+  - {fileID: 8041560219886136004}
+  - {fileID: 4730029966438487514}
+  - {fileID: 3700737847448521298}
+  - {fileID: 7407469323072482588}
+--- !u!1 &8099953586681915888
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9163888744532119461}
+  - component: {fileID: 7072734532998629370}
+  - component: {fileID: 2266182236942898549}
+  m_Layer: 0
+  m_Name: CursedObjTriggerZone
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9163888744532119461
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8099953586681915888}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.551, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6417856660644944404}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &7072734532998629370
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8099953586681915888}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 0.65677774, z: 1}
+  m_Center: {x: 0.046728384, y: 0.31279415, z: 0}
+--- !u!114 &2266182236942898549
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8099953586681915888}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dbb00524c8951554790af0243fa2db45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &8312832358207958244
 GameObject:
   m_ObjectHideFlags: 0
@@ -1744,7 +1819,7 @@ GameObject:
   - component: {fileID: 2453405439497424528}
   m_Layer: 0
   m_Name: CandlePoint_3
-  m_TagString: Untagged
+  m_TagString: CandlePoint
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
