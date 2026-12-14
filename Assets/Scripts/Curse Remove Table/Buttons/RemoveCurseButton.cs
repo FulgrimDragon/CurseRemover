@@ -17,8 +17,12 @@ namespace Button
 
 
         protected override void Press()
-        {          
-            m_detectCursedObj.cursedObjectController.RemoveCurses();
+        {
+            if(m_curseRemoveTableController.m_curseCanBeRemoved)
+            {
+                m_detectCursedObj.cursedObjectController.RemoveCurses();
+                m_curseRemoveTableController.ResetCurseRemoveTable();
+            }
         }
     }
 }

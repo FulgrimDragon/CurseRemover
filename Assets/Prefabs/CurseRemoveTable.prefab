@@ -1934,6 +1934,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   isCursedObjInTriggerZone: 0
+  cursedObjectInZone: {fileID: 0}
+  cursedObjectController: {fileID: 0}
 --- !u!1 &8312832358207958244
 GameObject:
   m_ObjectHideFlags: 0
