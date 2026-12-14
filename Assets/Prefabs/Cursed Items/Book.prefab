@@ -137,6 +137,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4c4e49a9706c2be4fb156bf40bc31ebd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  m_isCursed: 0
+  m_blueCurse: 0
+  m_redCurse: 0
+  m_blueCurseComponent: {fileID: 6464692730153605854}
+  m_redCurseComponent: {fileID: 1872914773290630582}
 --- !u!1 &1872914773290630582
 GameObject:
   m_ObjectHideFlags: 0
