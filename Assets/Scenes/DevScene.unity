@@ -1243,6 +1243,7 @@ MonoBehaviour:
   - {fileID: 1831548503}
   - {fileID: 825808982}
   - {fileID: 469740225}
+  m_cursedObjectController: {fileID: 1960707857}
 --- !u!1 &658312491
 GameObject:
   m_ObjectHideFlags: 0
@@ -3290,6 +3291,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1952234602}
   m_CullTransparentMesh: 1
+--- !u!114 &1960707857 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2288734953659564517, guid: 09134649526bc1942af30f9051f1636f, type: 3}
+  m_PrefabInstance: {fileID: 6744648775427699506}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c4e49a9706c2be4fb156bf40bc31ebd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!114 &2032806187 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4373244621899131668, guid: 74039381b927b55439b846c7caf77b87, type: 3}
@@ -3626,6 +3638,18 @@ PrefabInstance:
     - target: {fileID: 1872914773290630582, guid: 09134649526bc1942af30f9051f1636f, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2288734953659564517, guid: 09134649526bc1942af30f9051f1636f, type: 3}
+      propertyPath: m_blueCurse
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2288734953659564517, guid: 09134649526bc1942af30f9051f1636f, type: 3}
+      propertyPath: m_CurseLiftedJumpForce
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2288734953659564517, guid: 09134649526bc1942af30f9051f1636f, type: 3}
+      propertyPath: m_CurseLiftedJumpDuration
+      value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 7332916314522370720, guid: 09134649526bc1942af30f9051f1636f, type: 3}
       propertyPath: m_LocalPosition.x
