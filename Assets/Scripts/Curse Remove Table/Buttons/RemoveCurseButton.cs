@@ -1,3 +1,4 @@
+using CursedObject;
 using CurseRemoveTable;
 using UnityEngine;
 
@@ -5,22 +6,19 @@ namespace Button
 {
     public class RemoveCurseButton : Button
     {
-        private CurseRemoveTableController m_curseRemoveTableController;
+        DetectCursedObj m_detectCursedObj;
+        CurseRemoveTableController m_curseRemoveTableController;
 
         private void Start()
         {
+            m_detectCursedObj = FindAnyObjectByType<DetectCursedObj>();
             m_curseRemoveTableController = FindAnyObjectByType<CurseRemoveTableController>();
         }
+
+
         protected override void Press()
-        {
-            if(m_curseRemoveTableController.m_curseCanBeRemoved)
-            {
-                Debug.Log("Curse Removed");
-            }
-            else
-            {
-                Debug.Log("Curse Cannot Be Removed");
-            }
+        {          
+            m_detectCursedObj.cursedObjectController.RemoveCurses();
         }
     }
 }
