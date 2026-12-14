@@ -1,3 +1,4 @@
+using CursedObject;
 using CurseRemoveTable;
 using UnityEngine;
 
@@ -7,6 +8,7 @@ namespace CurseRemoveTable
     {
         [SerializeField] private CandlePoint[] m_candlePoints;
         private DetectCursedObj m_detectCursedObj;
+        private CursedObjectController m_cursedObjectController;
 
         public bool m_curseCanBeRemoved = false;
 
@@ -26,6 +28,7 @@ namespace CurseRemoveTable
             if(m_detectCursedObj.isCursedObjInTriggerZone)
             {
                 Debug.Log("Cursed Object On Table");
+                m_cursedObjectController = m_detectCursedObj.cursedObjectController;
                 return true;
             }
             return false;
@@ -35,8 +38,24 @@ namespace CurseRemoveTable
         {
             if(m_candlePoints[1].isCandleInPlace && m_candlePoints[4].isCandleInPlace && m_candlePoints[7].isCandleInPlace)
             {
-                Debug.Log("Blue curse can be removed");
-                m_curseCanBeRemoved = true;
+                Debug.Log("Blue Curse candles in place");
+                if(m_cursedObjectController.m_blueCurse)
+                {
+                    Debug.Log("Blue curse can be removed");
+                    m_curseCanBeRemoved = true;
+                }
+            }
+            else
+            {
+                m_curseCanBeRemoved = false;
+            }
+        }
+
+        public void ResetCurseRemoveTable()
+        {
+            foreach(CandlePoint candlePoints in m_candlePoints)
+            {
+                candlePoints.ResetCandlePoint();
             }
         }
     }

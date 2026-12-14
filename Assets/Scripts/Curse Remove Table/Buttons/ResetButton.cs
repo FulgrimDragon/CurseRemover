@@ -5,18 +5,15 @@ namespace Button
 {
     public class ResetButton : Button
     {
-        [SerializeField] CandlePoint[] m_candlePoint;
+        CurseRemoveTableController m_curseRemoveTableController;
 
         private void Start()
         {
-            m_candlePoint = FindObjectsByType<CandlePoint>();
+            m_curseRemoveTableController = FindAnyObjectByType<CurseRemoveTableController>();
         }
         protected override void Press()
         {
-            foreach(CandlePoint candlePoint in m_candlePoint)
-            {
-                candlePoint.ResetCandlePoint();
-            }
+            m_curseRemoveTableController.ResetCurseRemoveTable();
         }
     }
 }

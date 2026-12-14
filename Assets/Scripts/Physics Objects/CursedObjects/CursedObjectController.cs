@@ -6,10 +6,10 @@ namespace CursedObject
     public class CursedObjectController : MonoBehaviour
     {
         [Header("Cursed Object Parameters")]
-        [SerializeField] private bool m_isCursed = false;
+        public bool m_isCursed = false;
         [Space(10)]
-        [SerializeField] private bool m_blueCurse = false;
-        [SerializeField] private bool m_redCurse = false;
+        public bool m_blueCurse = false;
+        public bool m_redCurse = false;
         [Space(10)]
         [SerializeField] private float m_CurseLiftedJumpForce = 0.2f;
         [SerializeField] private float m_CurseLiftedJumpDuration = 0.1f;
