@@ -35,7 +35,7 @@ namespace Player
                 if(m_heldObject == null)
                 {
                     RaycastHit hit;
-                    if(Physics.Raycast(transform.position, transform.forward, out hit, m_pickupRange))
+                    if(Physics.Raycast(transform.position, transform.forward, out hit, m_pickupRange, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Ignore))
                     {
 
                         TryPickup(hit.transform.gameObject);
