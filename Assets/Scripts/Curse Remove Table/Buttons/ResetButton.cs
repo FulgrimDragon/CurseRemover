@@ -14,6 +14,7 @@ namespace Button
         protected override void Press()
         {
             m_curseRemoveTableController.ResetCurseRemoveTable();
+            Debug.Log("Curse Remove Table Reset");
         }
     }
 }
