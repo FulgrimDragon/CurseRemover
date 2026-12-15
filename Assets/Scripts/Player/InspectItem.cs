@@ -31,7 +31,6 @@ namespace Player
         {
             if(m_pickupController.isItemHeld && m_inspectButton.IsPressed())
             {
-                Debug.Log("Inspecting item");
                 inspectingItem = true;
                 HandleItemInspection();
                 m_targetFOV = m_zoomAmount;
