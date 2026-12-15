@@ -37,8 +37,6 @@ namespace CurseRemoveTable
                 m_candleObject.SetActive(true);
 
                 isCandleInPlace = true;
-
-                Debug.Log("Candle is in place");
             }
         }
     }
