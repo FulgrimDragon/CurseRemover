@@ -65,7 +65,7 @@ public class DevTools : MonoBehaviour
     {
         if (m_cursedObjectController != null)
         {
-            m_cursedObjectController.RemoveCurses();
+            m_cursedObjectController.ClenseObject();
 
             Debug.Log("Removing Curses From Object");
         }
