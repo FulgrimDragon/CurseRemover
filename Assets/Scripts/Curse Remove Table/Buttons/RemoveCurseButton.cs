@@ -20,8 +20,15 @@ namespace Button
         {
             if(m_curseRemoveTableController.m_curseCanBeRemoved)
             {
-                m_detectCursedObj.cursedObjectController.RemoveCurses();
+                m_detectCursedObj.cursedObjectController.ClenseObject();
                 m_curseRemoveTableController.ResetCurseRemoveTable();
+                Debug.Log("Curses removed from object");
+            }
+            else
+            {
+                m_detectCursedObj.cursedObjectController.BurnObject();
+                m_curseRemoveTableController.ResetCurseRemoveTable();
+                Debug.Log("burnt object, wrong ritual");
             }
         }
     }
