@@ -7,16 +7,20 @@ namespace CursedObject
     {
         [Header("Cursed Object Parameters")]
         public bool m_isCursed = false;
+        public bool m_isBurnt = false;
         [Space(10)]
         public bool m_blueCurse = false;
         public bool m_redCurse = false;
         [Space(10)]
-        [SerializeField] private float m_CurseLiftedJumpForce = 0.2f;
-        [SerializeField] private float m_CurseLiftedJumpDuration = 0.1f;
+        [SerializeField] private float m_objectJumpForce = 0.2f;
+        [SerializeField] private float m_objectJumpDuration = 0.1f;
 
         [Header("Cursed Object Components")]
         [SerializeField] private GameObject m_blueCurseComponent;
         [SerializeField] private GameObject m_redCurseComponent;
+
+        [SerializeField] private GameObject m_normalModel;
+        [SerializeField] private GameObject m_burntModel;
 
         private Rigidbody m_rigidbody;
 
@@ -27,10 +31,10 @@ namespace CursedObject
         private void Update()
         {
             m_isCursed = CheckIfCursed();
-            HandleCurseStates();
+            HandleStates();
         }
 
-        void HandleCurseStates()
+        void HandleStates()
         {
             if(m_blueCurse)
             {
@@ -49,6 +53,17 @@ namespace CursedObject
             {
                 m_redCurseComponent.SetActive(false);
             }
+
+            if(m_isBurnt)
+            {
+                m_normalModel.SetActive(false);
+                m_burntModel.SetActive(true);
+            }
+            else
+            {
+                m_normalModel.SetActive(true);
+                m_burntModel.SetActive(false);
+            }
         }
 
         bool CheckIfCursed()
@@ -62,23 +77,34 @@ namespace CursedObject
                 return false;
             }
         }
-        public void RemoveCurses()
+        public void ClenseObject()
         {
             if(m_isCursed)
             {
                 m_blueCurse = false;
                 m_redCurse = false;
-                StartCoroutine(CurseLifedJumpRoutine());
+                StartCoroutine(ObjectJumpRoutine());
             }
         }
 
-        private IEnumerator CurseLifedJumpRoutine()
+        public void BurnObject()
+        {
+            if(m_isCursed)
+            {
+                m_blueCurse = false;
+                m_redCurse = false;
+                m_isBurnt = true;
+                StartCoroutine(ObjectJumpRoutine());
+            }
+        }
+
+        private IEnumerator ObjectJumpRoutine()
         {
             float elapsedTime = 0f;
-            
-            while(elapsedTime < m_CurseLiftedJumpDuration)
+
+            while(elapsedTime < m_objectJumpDuration)
             {
-                m_rigidbody.AddForce(Vector3.up * m_CurseLiftedJumpForce, ForceMode.Impulse);
+                m_rigidbody.AddForce(Vector3.up * m_objectJumpForce, ForceMode.Impulse);
                 elapsedTime += Time.deltaTime;
                 yield return null;
             }
