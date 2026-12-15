@@ -710,6 +710,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bcab9066a455b4e4e9fdbde69cc1a4dd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+--- !u!114 &343564766 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2266182236942898549, guid: 74039381b927b55439b846c7caf77b87, type: 3}
+  m_PrefabInstance: {fileID: 658098751982726897}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dbb00524c8951554790af0243fa2db45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &365577331
 GameObject:
   m_ObjectHideFlags: 0
@@ -3549,6 +3560,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7935365919937300844, guid: 74039381b927b55439b846c7caf77b87, type: 3}
+      propertyPath: m_detectCursedObj
+      value: 
+      objectReference: {fileID: 343564766}
     - target: {fileID: 8002283241218316096, guid: 74039381b927b55439b846c7caf77b87, type: 3}
       propertyPath: m_Name
       value: CurseRemoveTable
