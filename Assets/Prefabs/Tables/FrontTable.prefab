@@ -438,7 +438,7 @@ Transform:
   m_GameObject: {fileID: 4651184795234079260}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.68436956, y: -0.019999862, z: -1.9778699}
+  m_LocalPosition: {x: -0.672, y: -0.019999862, z: -1.747}
   m_LocalScale: {x: 0.175, y: 0.175, z: 0.175}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -534,6 +534,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a16d22dc74610a94eb7c5156f7218437, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SellObjectButton
+  m_detectCursedObj: {fileID: 4641153825797340043}
 --- !u!1 &4718640067911681151
 GameObject:
   m_ObjectHideFlags: 0
