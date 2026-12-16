@@ -6,7 +6,7 @@ namespace CurseRemoveTable
     public class DetectCursedObj : MonoBehaviour
     {
         public bool isCursedObjInTriggerZone = false;
-        public GameObject cursedObjectInZone;
+        public GameObject cursedObjectInZone = null;
         public CursedObjectController cursedObjectController;
 
         private void OnTriggerEnter(Collider other)
