@@ -1,5 +1,36 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!1 &78551954867045937
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1245630613161347761}
+  m_Layer: 0
+  m_Name: CursedObjectSpawnPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1245630613161347761
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 78551954867045937}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 1, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 9093709377472668474}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &643538582711864207
 GameObject:
   m_ObjectHideFlags: 0
@@ -10,6 +41,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2816196556658517490}
   - component: {fileID: 841218803654585858}
+  - component: {fileID: 4641153825797340043}
   m_Layer: 0
   m_Name: SellTriggerZone
   m_TagString: Untagged
@@ -47,12 +79,27 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
   m_Size: {x: 0.7798307, y: 0.5460271, z: 0.81379414}
   m_Center: {x: -0.009084463, y: 0.042208225, z: -0.09310293}
+--- !u!114 &4641153825797340043
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 643538582711864207}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dbb00524c8951554790af0243fa2db45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CurseRemoveTable.DetectCursedObj
+  isCursedObjInTriggerZone: 0
+  cursedObjectInZone: {fileID: 0}
+  cursedObjectController: {fileID: 0}
 --- !u!1 &914255461293277870
 GameObject:
   m_ObjectHideFlags: 0
@@ -65,7 +112,7 @@ GameObject:
   - component: {fileID: 5340153336430849909}
   - component: {fileID: 4147490453675543403}
   - component: {fileID: 5393231033336835429}
-  - component: {fileID: 1342807327249703370}
+  - component: {fileID: 941724219775200160}
   m_Layer: 6
   m_Name: SpawnCursedObjectButton
   m_TagString: Button
@@ -82,11 +129,11 @@ Transform:
   m_GameObject: {fileID: 914255461293277870}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.45, y: 0.464, z: 1.803}
+  m_LocalPosition: {x: -0.8013694, y: -0.035999894, z: 0.9591298}
   m_LocalScale: {x: 0.175, y: 0.175, z: 0.175}
   m_ConstrainProportionsScale: 1
   m_Children: []
-  m_Father: {fileID: 9093709377472668474}
+  m_Father: {fileID: 3230255960927424184}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &5340153336430849909
 MeshFilter:
@@ -166,7 +213,7 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &1342807327249703370
+--- !u!114 &941724219775200160
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -175,9 +222,14 @@ MonoBehaviour:
   m_GameObject: {fileID: 914255461293277870}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f33958b9960f23848b28c79a1c25f345, type: 3}
+  m_Script: {fileID: 11500000, guid: 2ec539fb770a4614ba9f0933834cfe1d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Button.Button
+  m_EditorClassIdentifier: Assembly-CSharp::Button.SpawnCursedObjectButton
+  m_cursedObjectPrefab: {fileID: 792064137553994571, guid: 09134649526bc1942af30f9051f1636f, type: 3}
+  m_spawnPoint: {fileID: 78551954867045937}
+  m_blueCurseWeight: 45
+  m_redCurseWeight: 45
+  m_bothCursesWeight: 15
 --- !u!1 &1111633370205976223
 GameObject:
   m_ObjectHideFlags: 0
@@ -324,6 +376,39 @@ Transform:
   - {fileID: 8108307902803362147}
   m_Father: {fileID: 9093709377472668474}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1636757364167357168
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3230255960927424184}
+  m_Layer: 0
+  m_Name: Buttons
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3230255960927424184
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1636757364167357168}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.3513695, y: 0.49999988, z: 0.8438699}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7780912743465610345}
+  - {fileID: 2766874292752912501}
+  m_Father: {fileID: 9093709377472668474}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &4651184795234079260
 GameObject:
   m_ObjectHideFlags: 0
@@ -336,7 +421,7 @@ GameObject:
   - component: {fileID: 6882545960653913611}
   - component: {fileID: 8517346561446618649}
   - component: {fileID: 6742594452286951281}
-  - component: {fileID: 5963283639450495439}
+  - component: {fileID: 6867642642343174350}
   m_Layer: 6
   m_Name: SellObjectButton
   m_TagString: Button
@@ -353,11 +438,11 @@ Transform:
   m_GameObject: {fileID: 4651184795234079260}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.333, y: 0.48, z: -1.134}
+  m_LocalPosition: {x: -0.68436956, y: -0.019999862, z: -1.9778699}
   m_LocalScale: {x: 0.175, y: 0.175, z: 0.175}
   m_ConstrainProportionsScale: 1
   m_Children: []
-  m_Father: {fileID: 9093709377472668474}
+  m_Father: {fileID: 3230255960927424184}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &6882545960653913611
 MeshFilter:
@@ -437,7 +522,7 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &5963283639450495439
+--- !u!114 &6867642642343174350
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -446,9 +531,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 4651184795234079260}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f33958b9960f23848b28c79a1c25f345, type: 3}
+  m_Script: {fileID: 11500000, guid: a16d22dc74610a94eb7c5156f7218437, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Button.Button
+  m_EditorClassIdentifier: Assembly-CSharp::SellObjectButton
 --- !u!1 &4718640067911681151
 GameObject:
   m_ObjectHideFlags: 0
@@ -480,8 +565,8 @@ Transform:
   m_Children:
   - {fileID: 3633710630997987733}
   - {fileID: 2816196556658517490}
-  - {fileID: 7780912743465610345}
-  - {fileID: 2766874292752912501}
+  - {fileID: 1245630613161347761}
+  - {fileID: 3230255960927424184}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &5346475665326294946
