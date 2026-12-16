@@ -27,6 +27,7 @@ namespace CursedObject
         private void Start()
         {
             m_rigidbody = GetComponentInChildren<Rigidbody>();
+            HandleStates();
         }
         private void Update()
         {
