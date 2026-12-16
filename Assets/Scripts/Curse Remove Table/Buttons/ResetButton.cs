@@ -5,12 +5,8 @@ namespace Button
 {
     public class ResetButton : Button
     {
-        CurseRemoveTableController m_curseRemoveTableController;
+        [SerializeField] CurseRemoveTableController m_curseRemoveTableController;
 
-        private void Start()
-        {
-            m_curseRemoveTableController = FindAnyObjectByType<CurseRemoveTableController>();
-        }
         protected override void Press()
         {
             m_curseRemoveTableController.ResetCurseRemoveTable();

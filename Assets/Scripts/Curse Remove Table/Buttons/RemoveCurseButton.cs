@@ -6,30 +6,32 @@ namespace Button
 {
     public class RemoveCurseButton : Button
     {
-        DetectCursedObj m_detectCursedObj;
-        CurseRemoveTableController m_curseRemoveTableController;
-
-        private void Start()
-        {
-            m_detectCursedObj = FindAnyObjectByType<DetectCursedObj>();
-            m_curseRemoveTableController = FindAnyObjectByType<CurseRemoveTableController>();
-        }
-
+        [SerializeField] DetectCursedObj m_detectCursedObj;
+        [SerializeField] CurseRemoveTableController m_curseRemoveTableController;
 
         protected override void Press()
         {
-            if(m_curseRemoveTableController.m_curseCanBeRemoved)
+            if(m_detectCursedObj.cursedObjectController != null)
             {
-                m_detectCursedObj.cursedObjectController.ClenseObject();
-                m_curseRemoveTableController.ResetCurseRemoveTable();
-                Debug.Log("Curses removed from object");
+                if(m_curseRemoveTableController.m_curseCanBeRemoved)
+                {
+                    m_detectCursedObj.cursedObjectController.ClenseObject();
+                    m_curseRemoveTableController.ResetCurseRemoveTable();
+                    Debug.Log("Curses removed from object");
+                }
+                else
+                {
+                    m_detectCursedObj.cursedObjectController.BurnObject();
+                    m_curseRemoveTableController.ResetCurseRemoveTable();
+                    Debug.Log("burnt object, wrong ritual");
+                }
             }
             else
             {
-                m_detectCursedObj.cursedObjectController.BurnObject();
-                m_curseRemoveTableController.ResetCurseRemoveTable();
-                Debug.Log("burnt object, wrong ritual");
+                Debug.Log("No cursed object in trigger zone or object is already cleansed/burnt");
             }
+
+            
         }
     }
 }
