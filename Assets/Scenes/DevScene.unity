@@ -3547,6 +3547,10 @@ PrefabInstance:
       propertyPath: m_interact.m_Name
       value: Interact
       objectReference: {fileID: 0}
+    - target: {fileID: 3646345641032635832, guid: 1cc702cebec5e794ba410ea81ccb0b18, type: 3}
+      propertyPath: m_StepOffset
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7366092397468407248, guid: 1cc702cebec5e794ba410ea81ccb0b18, type: 3}
       propertyPath: m_Name
       value: Player
