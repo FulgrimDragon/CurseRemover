@@ -144,6 +144,7 @@ GameObject:
   - component: {fileID: 5410494569235787391}
   - component: {fileID: 8217387200394337597}
   - component: {fileID: 7037104678454067831}
+  - component: {fileID: 479300810487411339}
   m_Layer: 6
   m_Name: RefundMaterialButton
   m_TagString: Button
@@ -244,6 +245,20 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &479300810487411339
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3666746195270722001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8646c0e4b893a7649869e674d3c57ac0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  m_detectMaterialObj: {fileID: 4154276648081177526}
+  m_gameManager: {fileID: 0}
 --- !u!1 &4386929496808087361
 GameObject:
   m_ObjectHideFlags: 0
@@ -606,6 +621,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2548935360076900824}
   - component: {fileID: 9212844523988996748}
+  - component: {fileID: 4154276648081177526}
   m_Layer: 0
   m_Name: DetectMaterialZone
   m_TagString: Untagged
@@ -649,3 +665,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.6569639, y: 0.6250987, z: 0.6019355}
   m_Center: {x: -0.171517, y: -0.18745029, z: -0.19903171}
+--- !u!114 &4154276648081177526
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8956100299022018718}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17f0e33a8f0187c49a4f95947fa20be9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  areMaterialsInTriggerZone: 0
+  materialObjectsInZone: []
+  targetTags:
+  - Candle
