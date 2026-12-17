@@ -27,7 +27,7 @@ namespace CurseRemoveTable
 
         private void OnTriggerEnter(Collider other)
         {
-            if(other.CompareTag("Candle"))
+            if(other.CompareTag("Candle") && isCandleInPlace == false)
             {
                 ObjectCandle candle = other.GetComponent<ObjectCandle>();
                 if(candle != null)  m_pickupController.Drop(); 
