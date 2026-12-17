@@ -9,6 +9,7 @@ TagManager:
   - CandlePoint
   - Button
   - CursedObjZone
+  - GameManager
   layers:
   - Default
   - TransparentFX
