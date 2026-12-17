@@ -32,7 +32,7 @@ namespace CurseRemoveTable
                 ObjectCandle candle = other.GetComponent<ObjectCandle>();
                 if(candle != null)  m_pickupController.Drop(); 
 
-                Destroy(other.gameObject);
+                Destroy(candle.transform.parent.gameObject);
 
                 m_candleObject.SetActive(true);
 
