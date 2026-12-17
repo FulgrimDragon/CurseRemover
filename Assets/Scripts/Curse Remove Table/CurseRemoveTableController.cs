@@ -6,7 +6,7 @@ namespace CurseRemoveTable
 {
     public class CurseRemoveTableController : MonoBehaviour
     {
-        [SerializeField] private CandlePoint[] m_candlePoints;
+        public CandlePoint[] m_candlePoints;
         [SerializeField] private DetectCursedObj m_detectCursedObj;
 
         private CursedObjectController m_cursedObjectController;
