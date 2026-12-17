@@ -3639,49 +3639,9 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 4429318596584638941, guid: da7772e68db9935438f92be1e13a3aba, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.70710677
-      objectReference: {fileID: 0}
-    - target: {fileID: 4429318596584638941, guid: da7772e68db9935438f92be1e13a3aba, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0.00000031139294
-      objectReference: {fileID: 0}
-    - target: {fileID: 4429318596584638941, guid: da7772e68db9935438f92be1e13a3aba, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: 4429318596584638941, guid: da7772e68db9935438f92be1e13a3aba, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0.00000024740055
-      objectReference: {fileID: 0}
-    - target: {fileID: 4429318596584638941, guid: da7772e68db9935438f92be1e13a3aba, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: -0.513
-      objectReference: {fileID: 0}
-    - target: {fileID: 4429318596584638941, guid: da7772e68db9935438f92be1e13a3aba, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: -0.271
-      objectReference: {fileID: 0}
-    - target: {fileID: 4429318596584638941, guid: da7772e68db9935438f92be1e13a3aba, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4429318596584638941, guid: da7772e68db9935438f92be1e13a3aba, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 90
-      objectReference: {fileID: 0}
-    - target: {fileID: 4429318596584638941, guid: da7772e68db9935438f92be1e13a3aba, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 4718640067911681151, guid: da7772e68db9935438f92be1e13a3aba, type: 3}
       propertyPath: m_Name
       value: FrontTable
-      objectReference: {fileID: 0}
-    - target: {fileID: 8722612471670613065, guid: da7772e68db9935438f92be1e13a3aba, type: 3}
-      propertyPath: m_text
-      value: Summon Cursed Object button
       objectReference: {fileID: 0}
     - target: {fileID: 9093709377472668474, guid: da7772e68db9935438f92be1e13a3aba, type: 3}
       propertyPath: m_LocalPosition.x
