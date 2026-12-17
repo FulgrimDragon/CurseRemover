@@ -1772,6 +1772,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Button.ResetButton
   m_curseRemoveTableController: {fileID: 7935365919937300844}
+  m_materialRefundSpawnPoint: {fileID: 8596257064803781956}
+  m_candleMaterial: {fileID: 9003682920536865883, guid: 03a32e6892fdeee4fa3bdf1ee6b23757, type: 3}
 --- !u!1 &7555244012944825712
 GameObject:
   m_ObjectHideFlags: 0
@@ -1953,6 +1955,7 @@ Transform:
   m_LocalScale: {x: 0.7, y: 0.7, z: 0.7}
   m_ConstrainProportionsScale: 1
   m_Children:
+  - {fileID: 1323952487066147944}
   - {fileID: 2688017992697772140}
   - {fileID: 2434500338007035703}
   - {fileID: 9163888744532119461}
@@ -2120,6 +2123,37 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CurseRemoveTable.CandlePoint
   isCandleInPlace: 0
+--- !u!1 &8596257064803781956
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1323952487066147944}
+  m_Layer: 0
+  m_Name: MaterialSpawnPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1323952487066147944
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8596257064803781956}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 1.0714285, z: -2.731}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6417856660644944404}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &8911101351382334424
 GameObject:
   m_ObjectHideFlags: 0
