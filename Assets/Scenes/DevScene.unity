@@ -1567,7 +1567,7 @@ GameObject:
   - component: {fileID: 1085658166}
   m_Layer: 0
   m_Name: GameManager
-  m_TagString: Untagged
+  m_TagString: GameManager
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3452,7 +3452,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1318698961362013726, guid: b0d498b77222d024fb3a92f19b4bb9d5, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 0.608
       objectReference: {fileID: 0}
     - target: {fileID: 1318698961362013726, guid: b0d498b77222d024fb3a92f19b4bb9d5, type: 3}
       propertyPath: m_LocalPosition.y
@@ -3460,7 +3460,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1318698961362013726, guid: b0d498b77222d024fb3a92f19b4bb9d5, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1318698961362013726, guid: b0d498b77222d024fb3a92f19b4bb9d5, type: 3}
       propertyPath: m_LocalRotation.w
