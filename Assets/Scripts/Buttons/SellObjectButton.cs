@@ -7,6 +7,13 @@ namespace Button
     {
         [SerializeField] DetectCursedObj m_detectCursedObj;
 
+        [SerializeField] GameManager.GameManager m_gameManager;
+
+        private void Start()
+        {
+            m_gameManager = FindAnyObjectByType<GameManager.GameManager>();
+        }
+
         protected override void Press()
         {
             if(m_detectCursedObj.cursedObjectController != null)
@@ -21,6 +28,8 @@ namespace Button
                     else
                     {
                         Debug.Log("Sold object");
+
+                        m_gameManager.m_playerMoney += m_gameManager.m_cursedObjectSellPrice;
                     }
                 }
                 else
