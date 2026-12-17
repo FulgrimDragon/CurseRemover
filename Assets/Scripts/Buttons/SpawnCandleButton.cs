@@ -16,6 +16,12 @@ namespace Button
 
         protected override void Press()
         {
+            if(m_gameManager.m_playerMoney < m_gameManager.m_candleCost)
+            {
+                Debug.Log("Not enough money to spawn candle");
+                return;
+            }
+
             Transform objTrans = m_materialSpawnPoint.transform;
             GameObject instance = Instantiate(m_candle, objTrans);
             instance.transform.SetParent(null, true);
