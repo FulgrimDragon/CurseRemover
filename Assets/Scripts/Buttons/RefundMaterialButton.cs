@@ -1,5 +1,8 @@
+using Abertay.Analytics;
+using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.UIElements;
 
 namespace Button
 {
@@ -25,6 +28,11 @@ namespace Button
                         Destroy(material);
                         Debug.Log("Refunded candle(s)");
                         m_gameManager.m_playerMoney += m_gameManager.m_candleSellPrice;
+
+                        Dictionary<string, object> RefundedCandleData = new Dictionary<string, object>();
+                        RefundedCandleData.Add("Refunded Candle for ", m_gameManager.m_candleSellPrice);
+                        RefundedCandleData.Add("Player Money remaining ", m_gameManager.m_playerMoney);
+                        AnalyticsManager.SendCustomEvent("Refunded candles", RefundedCandleData);
                     }
                 }
             }

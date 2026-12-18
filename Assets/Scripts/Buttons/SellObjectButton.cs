@@ -1,4 +1,6 @@
+using Abertay.Analytics;
 using CurseRemoveTable;
+using System.Collections.Generic;
 using UnityEngine;
 
 namespace Button
@@ -30,6 +32,11 @@ namespace Button
                         Debug.Log("Sold object");
 
                         m_gameManager.m_playerMoney += m_gameManager.m_cursedObjectSellPrice;
+
+                        Dictionary<string, object> soldObjData = new Dictionary<string, object>();
+                        soldObjData.Add("Sold Object for ", m_gameManager.m_cursedObjectSellPrice);
+                        soldObjData.Add("Player Money remaining ", m_gameManager.m_playerMoney);
+                        AnalyticsManager.SendCustomEvent("Sold objects", soldObjData);
                     }
                 }
                 else

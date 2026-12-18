@@ -1,4 +1,6 @@
 using UnityEngine;
+using Abertay.Analytics;
+using System.Collections.Generic;
 
 namespace Button
 {
@@ -27,6 +29,11 @@ namespace Button
             instance.transform.SetParent(null, true);
 
             m_gameManager.m_playerMoney -= m_gameManager.m_candleCost;
+
+            Dictionary<string, object> spawnedCandleData = new Dictionary<string, object>();
+            spawnedCandleData.Add("Spawned Candle for ", m_gameManager.m_candleCost);
+            spawnedCandleData.Add("Player Money remaining ", m_gameManager.m_playerMoney);
+            AnalyticsManager.SendCustomEvent("Spawned candles", spawnedCandleData);
         }
     }
 }
